@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Money Transfer System</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f6f7fb; margin:40px; }
+    .card { background:#fff; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,.06); }
+    h1 { margin:0 0 16px; }
+    input, button { padding:10px; margin:6px 6px 6px 0; }
+    button { cursor:pointer; }
+    table { width:100%; border-collapse:collapse; margin-top:16px; }
+    th, td { border:1px solid #ddd; padding:10px; }
+    th { background:#f0f2f7; text-align:left; }
+    .rowbtn { margin-right:6px; }
+    .muted { color:#666; font-size:12px; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Money Transfer System</h1>
+
+    <div>
+      <input id="sender" placeholder="Sender account (e.g. KZ123)" />
+      <input id="receiver" placeholder="Receiver account (e.g. KZ999)" />
+      <input id="amount" type="number" step="0.01" placeholder="Amount" />
+      <input id="status" value="Completed" placeholder="Status" />
+      <button id="addBtn">Add</button>
+      <button id="updateBtn">Update</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <div class="muted">
+      Tip: Select a row → Edit → then Update.
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Sender</th>
+          <th>Receiver</th>
+          <th>Amount</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
